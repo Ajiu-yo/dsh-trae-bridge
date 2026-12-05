@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "外部 Agent",
+    "description": "把代码任务交给桌面 AI IDE（默认 Trae CN）：受控发送到 IDE 自己的聊天框，等窗口稳定，用 git diff 验收。",
+    "detail": "README.md"
+  }
+}

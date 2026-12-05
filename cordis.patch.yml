@@ -1,0 +1,16 @@
+- insert:
+    - id: external-agent
+      name: '@local/external-agent'
+      config:
+        # One desktop IDE. `agent` is a preset: trae (default) | cursor | windsurf,
+        # or an inline object that overrides what differs for another IDE.
+        #
+        # Machine-specific values belong in the profile's cordis.patch.yml, e.g.:
+        #
+        #   - id: external-agent
+        #     name: '@local/external-agent'
+        #     config:
+        #       agent: cursor
+        #       projectPaths:
+        #         MyProject: 'D:/path/to/MyProject'
+        agent: trae

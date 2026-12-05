@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "External Agent",
+    "description": "Hand code tasks to a desktop AI IDE (Trae CN by default): guarded submit into the IDE's own chat, wait for the window to settle, verify with git diff.",
+    "detail": "README.md"
+  }
+}

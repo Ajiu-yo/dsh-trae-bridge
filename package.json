@@ -1,0 +1,52 @@
+{
+  "name": "@local/external-agent",
+  "version": "1.0.1",
+  "private": true,
+  "license": "MIT",
+  "author": "Ajiu-yo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ajiu-yo/dsh-trae-bridge.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "trae",
+    "ui-automation",
+    "ide-automation",
+    "windows"
+  ],
+  "description": "Drive a desktop AI IDE (Trae CN by default) from DeepSeek Harness: guarded chat submit over UI automation, one-process wait, git acceptance evidence. No IDE API, no resident process.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "scripts/trae-uia.ps1",
+    "scripts/smoke.mjs",
+    "skills/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
